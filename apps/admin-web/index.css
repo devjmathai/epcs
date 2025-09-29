@@ -1,0 +1,4 @@
+/* App base styles (empty placeholder). Tailwind CDN is used in index.html. */
+html, body, #root {
+  height: 100%;
+}

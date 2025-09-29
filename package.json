@@ -1,0 +1,23 @@
+{
+  "name": "epcs-monorepo",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@9.12.0",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "turbo run build",
+    "dev": "turbo run dev --parallel",
+    "lint": "turbo run lint",
+    "test": "turbo run test",
+    "deploy:functions": "bash scripts/deploy-edge-functions.sh -p $SUPABASE_PROJECT_REF"
+  },
+  "devDependencies": {
+    "turbo": "^2.1.3"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.47.10"
+  }
+}

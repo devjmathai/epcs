@@ -1,0 +1,5 @@
+{
+  "name": "Event Participants Count System",
+  "description": "A comprehensive event management platform for government bodies, featuring an Admin Portal, a Ministry/Department Portal, an Event Manager App, and a Participant App. It leverages AI for automated participant headcount from images.",
+  "requestFramePermissions": []
+}
